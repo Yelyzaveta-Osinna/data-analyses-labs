@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9e108712853f48d4a4d37ab037c75e85 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9e108712853f48d4a4d37ab037c75e85" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9e108712853f48d4a4d37ab037c75e85 = L.map(
+                "map_9e108712853f48d4a4d37ab037c75e85",
+                {
+                    center: [49.55288475, 25.592854124669483],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c184332a6035369dd82bf1de173b3406 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, DeLorme, NAVTEQ",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c184332a6035369dd82bf1de173b3406.addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var poly_line_a65fb5e088c84d4e0136e281b89eb9cc = L.polyline(
+                [[49.5537071, 25.6004534], [49.5537023, 25.6003766], [49.5536767, 25.5999769], [49.5537339, 25.5999201], [49.5537113, 25.5995446], [49.5537029, 25.5994144], [49.5536782, 25.5992691], [49.5536558, 25.5986793], [49.5536279, 25.5980341], [49.5536174, 25.5976478], [49.5536186, 25.597534], [49.5536518, 25.5975307], [49.5536507, 25.5974827], [49.5543586, 25.5973831], [49.5546155, 25.5973508], [49.5547864, 25.5970318], [49.5547642, 25.5966567], [49.554876, 25.5960492], [49.555026, 25.5958468], [49.5550859, 25.5956472], [49.5551101, 25.5953464], [49.5551284, 25.595244], [49.5557472, 25.5950796], [49.5557199, 25.5949878], [49.5556941, 25.5949967], [49.5556941, 25.5949967], [49.5555677, 25.5943337], [49.5554359, 25.5936326], [49.5554233, 25.593555], [49.5554468, 25.5935458], [49.5553755, 25.5929773], [49.5553825, 25.5926514], [49.5552155, 25.5923552], [49.5552601, 25.5921952], [49.5554755, 25.5916927], [49.5558228, 25.5914665], [49.5558201, 25.5912637], [49.5557984, 25.5911203], [49.5557991, 25.5910063], [49.5558032, 25.5908898], [49.555677, 25.5906754], [49.555743, 25.5900614], [49.555743, 25.5900614], [49.5554899, 25.5900499], [49.5546072, 25.5881947], [49.5545214, 25.5880711], [49.5542977, 25.5877335], [49.5542135, 25.5875819], [49.5540363, 25.5872642], [49.5539554, 25.5875306], [49.5539051, 25.5876391], [49.553832, 25.5877137], [49.5538085, 25.5877317], [49.553609, 25.5879226], [49.553347, 25.5878484], [49.5533507, 25.5878038], [49.5533507, 25.5878038], [49.553347, 25.5878484], [49.5530304, 25.5877671], [49.5529598, 25.5877536], [49.5527574, 25.5877534], [49.5519382, 25.5878034], [49.5519194, 25.5875796], [49.5519118, 25.58749], [49.5518694, 25.5874985], [49.5518273, 25.5870063], [49.5517891, 25.5870139], [49.5516832, 25.5868775], [49.5513274, 25.5869117], [49.5508443, 25.5869804], [49.5506148, 25.5870087], [49.5506195, 25.58716], [49.5504993, 25.5871681], [49.5504033, 25.5871746], [49.5504085, 25.5873991], [49.5504224, 25.5879079], [49.5504224, 25.5879079], [49.5504395, 25.5884976], [49.5504583, 25.588951], [49.5505585, 25.5889485], [49.5506841, 25.5889449], [49.5507214, 25.5889974], [49.5509516, 25.5889748], [49.5515121, 25.5889099], [49.5518986, 25.5888756], [49.5519046, 25.5889864], [49.5519037, 25.5890431], [49.5519682, 25.5891432], [49.5520044, 25.5891563], [49.5521132, 25.5891958], [49.5524401, 25.589708], [49.5525162, 25.5897029], [49.5525162, 25.5897029], [49.5526063, 25.5896976], [49.5526128, 25.5900748], [49.5525672, 25.5900767], [49.5525942, 25.5906879], [49.5526502, 25.5908489], [49.5527061, 25.5910416], [49.5528155, 25.5910483], [49.5528836, 25.5910542], [49.5532976, 25.5910828], [49.5532976, 25.5910828], [49.5528836, 25.5910542], [49.5528155, 25.5910483], [49.5528084, 25.5914299], [49.5528064, 25.5916849], [49.5528045, 25.5919353], [49.5528018, 25.5921871], [49.5527989, 25.5924455], [49.5527978, 25.5925461], [49.5527944, 25.5928333], [49.5527944, 25.5928333], [49.5526908, 25.5928243], [49.5524726, 25.5927944], [49.5521305, 25.5927459], [49.5519924, 25.5927263], [49.55181, 25.5927061], [49.5513589, 25.5926562], [49.551329, 25.5926529], [49.5513047, 25.5926511], [49.5511341, 25.5926386], [49.5509466, 25.5926633], [49.5508222, 25.5926751], [49.5506762, 25.5926898], [49.5503632, 25.5926861], [49.5500655, 25.5926224], [49.5497316, 25.5925182], [49.5497221, 25.5925792], [49.5493237, 25.5924557], [49.5493133, 25.5925435], [49.5493133, 25.5925435], [49.5498399, 25.5926886], [49.5498486, 25.592622], [49.550067, 25.5926984], [49.5502003, 25.5927357], [49.5506883, 25.5928188], [49.5508298, 25.5928016], [49.5508626, 25.5931736], [49.5509961, 25.5943752], [49.551075, 25.5943758], [49.5510787, 25.5944302], [49.5511003, 25.594752], [49.5511119, 25.594924], [49.5513118, 25.5949148], [49.5513118, 25.5949148], [49.5518543, 25.5948903], [49.551929, 25.5949255], [49.5519314, 25.595157], [49.551933, 25.5952629], [49.5523361, 25.5952578], [49.5523364, 25.5953052], [49.5523419, 25.5961204], [49.5523675, 25.5976428], [49.5523678, 25.5976769], [49.5525915, 25.5976609], [49.5525932, 25.5977023], [49.5530333, 25.5976559], [49.5530357, 25.5979043], [49.5530357, 25.5979043], [49.5530333, 25.5976559], [49.5535493, 25.5975991], [49.5535771, 25.5976538], [49.5536051, 25.5986799], [49.5536284, 25.5992778], [49.553636, 25.5993149], [49.5536434, 25.5994223], [49.5536495, 25.599513], [49.5536514, 25.599555], [49.5536656, 25.599784], [49.5536767, 25.5999769], [49.5537023, 25.6003766], [49.5537071, 25.6004534]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            poly_line_a65fb5e088c84d4e0136e281b89eb9cc.bindTooltip(
+                `<div>
+                     маршрут по ребрах графа
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_e26bbf1e2fe73510bbf15901bff24037 = L.polyline(
+                [[49.5537363, 25.6006158972764], [49.5555786, 25.5952508], [49.5558207, 25.5903723], [49.553382150000004, 25.587606819542458], [49.5503226, 25.5880834], [49.5525322, 25.5898863], [49.5532324, 25.5912223], [49.5528934, 25.5928464], [49.5494932, 25.592786054545456], [49.5514925, 25.5948282], [49.5532482, 25.5978969], [49.5537363, 25.6006158972764]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": "5", "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            poly_line_e26bbf1e2fe73510bbf15901bff24037.bindTooltip(
+                `<div>
+                     прямі відрізки
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1563ead47e0474b17d02727deca3b504 = L.marker(
+                [49.5537363, 25.6006158972764],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_f566a0974a2297243eab3c255eaebc65 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f5a7071018662ca97a538ac45457cd19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62c9860a385ac04763eb67503ddf0dd1 = $(`<div id="html_62c9860a385ac04763eb67503ddf0dd1" style="width: 100.0%; height: 100.0%;">СТАРТ: Вокзал Тернопіль</div>`)[0];
+                popup_f5a7071018662ca97a538ac45457cd19.setContent(html_62c9860a385ac04763eb67503ddf0dd1);
+            
+        
+
+        marker_1563ead47e0474b17d02727deca3b504.bindPopup(popup_f5a7071018662ca97a538ac45457cd19)
+        ;
+
+        
+    
+    
+            marker_1563ead47e0474b17d02727deca3b504.bindTooltip(
+                `<div>
+                     СТАРТ: Вокзал Тернопіль
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1563ead47e0474b17d02727deca3b504.setIcon(icon_f566a0974a2297243eab3c255eaebc65);
+            
+    
+            var marker_5e4526b064a28531cc6adf894c279a56 = L.marker(
+                [49.5494932, 25.592786054545456],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_8867096e0414c7ccfbf1b5806e62e356 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f370afef265857ce1e84b07e840c52d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc7e90d50243efa277433cbac40956b1 = $(`<div id="html_dc7e90d50243efa277433cbac40956b1" style="width: 100.0%; height: 100.0%;">Тернопільський краєзнавчий музей</div>`)[0];
+                popup_0f370afef265857ce1e84b07e840c52d.setContent(html_dc7e90d50243efa277433cbac40956b1);
+            
+        
+
+        marker_5e4526b064a28531cc6adf894c279a56.bindPopup(popup_0f370afef265857ce1e84b07e840c52d)
+        ;
+
+        
+    
+    
+            marker_5e4526b064a28531cc6adf894c279a56.bindTooltip(
+                `<div>
+                     Тернопільський краєзнавчий музей
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5e4526b064a28531cc6adf894c279a56.setIcon(icon_8867096e0414c7ccfbf1b5806e62e356);
+            
+    
+            var marker_743e62fd5643c6d64b8d350d427a1c9a = L.marker(
+                [49.5532482, 25.5978969],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_2423e3da3c387586321cccbeef8983ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47fa45dc4914a21c60cd4d9c76f9cb6a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f8c62c158a4960ef613672bbc0383d1 = $(`<div id="html_0f8c62c158a4960ef613672bbc0383d1" style="width: 100.0%; height: 100.0%;">Музей політичних в’язнів</div>`)[0];
+                popup_47fa45dc4914a21c60cd4d9c76f9cb6a.setContent(html_0f8c62c158a4960ef613672bbc0383d1);
+            
+        
+
+        marker_743e62fd5643c6d64b8d350d427a1c9a.bindPopup(popup_47fa45dc4914a21c60cd4d9c76f9cb6a)
+        ;
+
+        
+    
+    
+            marker_743e62fd5643c6d64b8d350d427a1c9a.bindTooltip(
+                `<div>
+                     Музей політичних в’язнів
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_743e62fd5643c6d64b8d350d427a1c9a.setIcon(icon_2423e3da3c387586321cccbeef8983ba);
+            
+    
+            var marker_d7950c2bf3c6c154806d5d45db5c9a93 = L.marker(
+                [49.553382150000004, 25.587606819542458],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_0368eb1abdf5439deafaa2992f953aa6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_356e6b768435d77747dfddebf5cdb839 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21226a866e36cf861ad03b62d41bcfc9 = $(`<div id="html_21226a866e36cf861ad03b62d41bcfc9" style="width: 100.0%; height: 100.0%;">Тернопільський замок</div>`)[0];
+                popup_356e6b768435d77747dfddebf5cdb839.setContent(html_21226a866e36cf861ad03b62d41bcfc9);
+            
+        
+
+        marker_d7950c2bf3c6c154806d5d45db5c9a93.bindPopup(popup_356e6b768435d77747dfddebf5cdb839)
+        ;
+
+        
+    
+    
+            marker_d7950c2bf3c6c154806d5d45db5c9a93.bindTooltip(
+                `<div>
+                     Тернопільський замок
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d7950c2bf3c6c154806d5d45db5c9a93.setIcon(icon_0368eb1abdf5439deafaa2992f953aa6);
+            
+    
+            var marker_99b194df39cb03b4d7a821b6f8f324da = L.marker(
+                [49.5514925, 25.5948282],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_0b1c1a99372c22758fcbddeda309f912 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ca21f20fb7fe851ba9936400a17b8f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25989ab64a9e55ed7630cd50b4b22bde = $(`<div id="html_25989ab64a9e55ed7630cd50b4b22bde" style="width: 100.0%; height: 100.0%;">Соломії Крушельницькій</div>`)[0];
+                popup_9ca21f20fb7fe851ba9936400a17b8f6.setContent(html_25989ab64a9e55ed7630cd50b4b22bde);
+            
+        
+
+        marker_99b194df39cb03b4d7a821b6f8f324da.bindPopup(popup_9ca21f20fb7fe851ba9936400a17b8f6)
+        ;
+
+        
+    
+    
+            marker_99b194df39cb03b4d7a821b6f8f324da.bindTooltip(
+                `<div>
+                     Соломії Крушельницькій
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_99b194df39cb03b4d7a821b6f8f324da.setIcon(icon_0b1c1a99372c22758fcbddeda309f912);
+            
+    
+            var marker_4bcc003d83f5bec318552900310bc65f = L.marker(
+                [49.5558207, 25.5903723],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_42a30302d66033a096d8df572720913b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_985c8784f57d6c5e526dd73858e5b920 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b17597844b515f2cffd35a8f948848bf = $(`<div id="html_b17597844b515f2cffd35a8f948848bf" style="width: 100.0%; height: 100.0%;">Степану Бандері</div>`)[0];
+                popup_985c8784f57d6c5e526dd73858e5b920.setContent(html_b17597844b515f2cffd35a8f948848bf);
+            
+        
+
+        marker_4bcc003d83f5bec318552900310bc65f.bindPopup(popup_985c8784f57d6c5e526dd73858e5b920)
+        ;
+
+        
+    
+    
+            marker_4bcc003d83f5bec318552900310bc65f.bindTooltip(
+                `<div>
+                     Степану Бандері
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4bcc003d83f5bec318552900310bc65f.setIcon(icon_42a30302d66033a096d8df572720913b);
+            
+    
+            var marker_e003f68514c3f6ed12f4db459e1b471d = L.marker(
+                [49.5528934, 25.5928464],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_723ab9d27ffa3514a5224c48fd594426 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_51e4321acc5e62b55e9e6f93ab52acc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc1bb02eb137470c3ccfc78ad16ed965 = $(`<div id="html_fc1bb02eb137470c3ccfc78ad16ed965" style="width: 100.0%; height: 100.0%;">Іванові Франку</div>`)[0];
+                popup_51e4321acc5e62b55e9e6f93ab52acc5.setContent(html_fc1bb02eb137470c3ccfc78ad16ed965);
+            
+        
+
+        marker_e003f68514c3f6ed12f4db459e1b471d.bindPopup(popup_51e4321acc5e62b55e9e6f93ab52acc5)
+        ;
+
+        
+    
+    
+            marker_e003f68514c3f6ed12f4db459e1b471d.bindTooltip(
+                `<div>
+                     Іванові Франку
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e003f68514c3f6ed12f4db459e1b471d.setIcon(icon_723ab9d27ffa3514a5224c48fd594426);
+            
+    
+            var marker_3e60fd8ab6d540b65dcc0d2262d0ac77 = L.marker(
+                [49.5503226, 25.5880834],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_53f469e4c751755e23da1b29ee06df95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c7a33d340172a4a1ac7d7b593921c69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8858f449e843bafe2907c44925bdf576 = $(`<div id="html_8858f449e843bafe2907c44925bdf576" style="width: 100.0%; height: 100.0%;">Горбачевському Івану</div>`)[0];
+                popup_3c7a33d340172a4a1ac7d7b593921c69.setContent(html_8858f449e843bafe2907c44925bdf576);
+            
+        
+
+        marker_3e60fd8ab6d540b65dcc0d2262d0ac77.bindPopup(popup_3c7a33d340172a4a1ac7d7b593921c69)
+        ;
+
+        
+    
+    
+            marker_3e60fd8ab6d540b65dcc0d2262d0ac77.bindTooltip(
+                `<div>
+                     Горбачевському Івану
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e60fd8ab6d540b65dcc0d2262d0ac77.setIcon(icon_53f469e4c751755e23da1b29ee06df95);
+            
+    
+            var marker_70d7a39385024d2de44f55fe723589cc = L.marker(
+                [49.5555786, 25.5952508],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_31dbaf61f2705266f29ad46f4b243830 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00c44baf93e80118daee255ff84e3ade = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41a1b3de68f53d55e7b32933565e6ab7 = $(`<div id="html_41a1b3de68f53d55e7b32933565e6ab7" style="width: 100.0%; height: 100.0%;">Стецьку Ярославові</div>`)[0];
+                popup_00c44baf93e80118daee255ff84e3ade.setContent(html_41a1b3de68f53d55e7b32933565e6ab7);
+            
+        
+
+        marker_70d7a39385024d2de44f55fe723589cc.bindPopup(popup_00c44baf93e80118daee255ff84e3ade)
+        ;
+
+        
+    
+    
+            marker_70d7a39385024d2de44f55fe723589cc.bindTooltip(
+                `<div>
+                     Стецьку Ярославові
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_70d7a39385024d2de44f55fe723589cc.setIcon(icon_31dbaf61f2705266f29ad46f4b243830);
+            
+    
+            var marker_c7189ed6965df6e2f9fa21a33f1266d1 = L.marker(
+                [49.5525322, 25.5898863],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_eb8cfd95bb732e7d575b35c47141bb75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac3e6951b19aad730cf385a7911d4b92 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3d64141933366436160c0cb2f26d14f = $(`<div id="html_b3d64141933366436160c0cb2f26d14f" style="width: 100.0%; height: 100.0%;">Королю Данилові Галицькому</div>`)[0];
+                popup_ac3e6951b19aad730cf385a7911d4b92.setContent(html_b3d64141933366436160c0cb2f26d14f);
+            
+        
+
+        marker_c7189ed6965df6e2f9fa21a33f1266d1.bindPopup(popup_ac3e6951b19aad730cf385a7911d4b92)
+        ;
+
+        
+    
+    
+            marker_c7189ed6965df6e2f9fa21a33f1266d1.bindTooltip(
+                `<div>
+                     Королю Данилові Галицькому
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c7189ed6965df6e2f9fa21a33f1266d1.setIcon(icon_eb8cfd95bb732e7d575b35c47141bb75);
+            
+    
+            var marker_b07606a0d0e2df0f7da7e75a7f574f69 = L.marker(
+                [49.5532324, 25.5912223],
+                {
+}
+            ).addTo(map_9e108712853f48d4a4d37ab037c75e85);
+        
+    
+            var icon_740252f484895a23f729a59ddcdf85a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f2985309382d240f73fbd50682bb7b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ee296a089de58206254e2e4e50a715a = $(`<div id="html_2ee296a089de58206254e2e4e50a715a" style="width: 100.0%; height: 100.0%;">Йосипу Сліпому</div>`)[0];
+                popup_4f2985309382d240f73fbd50682bb7b0.setContent(html_2ee296a089de58206254e2e4e50a715a);
+            
+        
+
+        marker_b07606a0d0e2df0f7da7e75a7f574f69.bindPopup(popup_4f2985309382d240f73fbd50682bb7b0)
+        ;
+
+        
+    
+    
+            marker_b07606a0d0e2df0f7da7e75a7f574f69.bindTooltip(
+                `<div>
+                     Йосипу Сліпому
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b07606a0d0e2df0f7da7e75a7f574f69.setIcon(icon_740252f484895a23f729a59ddcdf85a5);
+            
+</script>
+</html>
